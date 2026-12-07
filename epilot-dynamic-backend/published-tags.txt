@@ -10,3 +10,4 @@
 0.2.0-oracle-native
 0.2.2-postgresql
 0.2.2-postgresql-native
+0.2.2-oracle
